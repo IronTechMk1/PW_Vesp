@@ -1,0 +1,13 @@
+<?php
+$quantidade = 15;
+$a = 0;
+$b = 1;
+
+echo "Sequencia de Fibonacci: <br></br>";
+for($i = 1; $i <= $quantidade; $i++){
+    echo $a." ";
+    $proximo = $a + $b;
+    $a = $b;
+    $b = $proximo;
+}
+?>
